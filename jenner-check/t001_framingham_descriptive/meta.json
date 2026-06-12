@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_framingham_descriptive",
+  "source_file": "DSC510_PA1_ShuyaChiang_update.sas",
+  "source_commit": "26145da726ade9218f2c4212f51a723c7680332e",
+  "tier": "real_data",
+  "notes": "Framingham Heart Study analysis from DSC510 course assignment; replaced UNC LIBNAME/PROC IMPORT path with local CSV; added mock 20-row cardiovascular dataset matching expected columns (SEX, TOTCHOL, GLUCOSE, SYSBP, DIABETES, PREVCHD, etc.); covers PROC FREQ, PROC UNIVARIATE, PROC MEANS, PROC SORT, PROC SGPLOT, PROC TTEST, PROC NPAR1WAY, PROC ANOVA, PROC CORR"
+}

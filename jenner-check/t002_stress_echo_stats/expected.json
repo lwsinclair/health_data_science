@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T02:30:00Z",
+  "_captured_run_id": "r_019eb9a560567ba39d039e1595f77fc4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC TTEST statement used.",
+    "NOTE: PROC ANOVA: 20 observations, 1 effects analyzed",
+    "NOTE: PROC CORR ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

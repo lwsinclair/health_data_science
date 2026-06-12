@@ -1,0 +1,75 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC IMPORT datafile=./input/stressEcho.csv out=stress_echo
+
+NOTE: Imported 20 rows from ./input/stressEcho.csv.
+NOTE: PROC PRINT data=stress_echo
+
+NOTE: PROC PRINT completed: 20 observations printed, 33 variables
+NOTE: PROC CONTENTS data=stress_echo
+
+NOTE: PROC CONTENTS completed: 20 observations, 33 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_gender.spec.json
+NOTE: ODS plot written: freq_hxofcig.spec.json
+NOTE: ODS plot written: freq_ecg.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC UNIVARIATE
+NOTE: PROC RANK data=stress_echo out=Some("stress_echo2") groups=3
+
+
+NOTE: Read 20 rows from /tmp/work/work/cc329e53-4692-4466-97f6-f59a2e3fcc7a/stress_echo.avro.
+NOTE: Wrote /tmp/work/work/cc329e53-4692-4466-97f6-f59a2e3fcc7a/stress_echo2.avro (20 rows, 34 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT age_tert defined (3 ranges).
+NOTE: DATA stress_echo2
+
+
+NOTE: Read 20 rows from stress_echo2.
+NOTE: Wrote stress_echo2 (20 rows, 37 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_hxofcig_hxofmi.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=stress_echo2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 20 rows from stress_echo2.
+NOTE: Wrote stress_echo2 (20 rows, 37 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TTEST data=stress_echo2
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC SORT data=stress_echo2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 20 rows from stress_echo2.
+NOTE: Wrote stress_echo2 (20 rows, 37 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC ANOVA data=stress_echo2
+
+NOTE: PROC ANOVA: using Python wrapper for advanced features
+NOTE: ODS plot written: anova_boxplot.spec.json
+NOTE: ODS plot written: anova_diagnostics.spec.json
+NOTE: PROC ANOVA: 20 observations, 1 effects analyzed
+NOTE: PROC TTEST data=stress_echo2
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC CORR data=stress_echo2
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.

@@ -1,0 +1,355 @@
+
+  Obs  BHR  BASEBP  BASEDP  PKHR  SBP     DP  DOSE  MAXHR  PCTMPHR  MBP  DPMAXDO  DOBDOSE  AGE  GENDER  BASEEF  DOBEF  CHESTPAIN  POSECG  EQUIVECG  RESTWMA  POSSE  NEWMI  NEWPTCA  NEWCABG  DEATH  HXOFHT  HXOFDM     HXOFCIG  HXOFMI  HXOFPTCA  HXOFCABG  ANY_EVENT        ECG
+-----  ---  ------  ------  ----  ---  -----  ----  -----  -------  ---  -------  -------  ---  ------  ------  -----  ---------  ------  --------  -------  -----  -----  -------  -------  -----  ------  ------  ----------  ------  --------  --------  ---------  ---------
+    1   72     130    9360   145  180  26100    30    185       78  185    26100       30   58  male        60     65          0       0         0        0      0      0        0        0      0       1       0  non-smoker       0         0         0          0  normal
+    2   68     145    9860   138  195  26910    40    185       74  195    26910       40   65  female      55     60          1       0         1        0      0      0        0        0      0       0       1  moderate         1         0         0          1  equivocal
+    3   80     120    9600   160  165  26400    20    190       84  170    27200       20   45  male        70     75          0       0         0        0      0      0        0        0      0       0       0  heavy            0         0         0          0  normal
+    4   65     160   10400   130  210  27300    40    185       70  210    27300       40   72  female      45     50          1       1         0        1      1      1        0        0      0       1       1  non-smoker       1         1         0          1  MI
+    5   75     135   10125   150  185  27750    30    185       81  185    27750       30   55  male        65     70          0       0         0        0      0      0        0        0      0       0       0  non-smoker       0         0         0          0  normal
+    6   70     150   10500   140  200  28000    40    185       75  200    28000       40   63  female      50     55          0       1         0        0      0      0        1        0      0       1       0  moderate         0         1         0          1  equivocal
+    7   85     125   10625   165  170  28050    20    190       87  175    28875       20   48  male        72     78          0       0         0        0      0      0        0        0      0       0       0  heavy            0         0         0          0  normal
+    8   60     155    9300   125  215  26875    30    185       67  215    26875       30   75  female      40     45          1       0         1        1      1      0        0        1      1       1       1  non-smoker       1         0         1          1  MI
+    9   78     128    9984   155  178  27590    30    185       83  182    28210       30   52  male        68     72          0       0         0        0      0      0        0        0      0       0       0  non-smoker       0         0         0          0  normal
+   10   66     148    9768   132  205  27060    40    185       71  208    27456       40   69  female      48     52          1       1         0        1      1      1        0        0      0       1       1  moderate         1         1         0          1  MI
+   11   82     122   10004   162  162  26244    20    192       84  166    26892       20   43  male        73     76          0       0         0        0      0      0        0        0      0       0       0  heavy            0         0         0          0  normal
+   12   64     158   10112   128  218  27904    40    185       69  218    27904       40   71  female      42     46          1       0         0        1      0      0        0        1      1       1       1  non-smoker       1         0         1          1  equivocal
+   13   76     132   10032   152  182  27664    30    185       82  185    28120       30   57  male        62     67          0       0         0        0      0      0        0        0      0       1       0  non-smoker       0         0         0          0  normal
+   14   69     147   10143   135  198  26730    40    185       73  200    27000       40   66  female      52     57          0       0         1        0      0      0        1        0      0       1       0  moderate         0         1         0          1  normal
+   15   83     124   10292   163  168  27384    20    192       85  170    27710       20   47  male        71     74          0       0         0        0      0      0        0        0      0       0       0  heavy            0         0         0          0  normal
+   16   63     156    9828   126  212  26712    40    185       68  214    26964       40   74  female      44     48          1       1         0        1      1      1        0        0      0       1       1  non-smoker       1         0         1          1  MI
+   17   77     130   10010   153  180  27540    30    185       82  183    28099       30   54  male        66     70          0       0         0        0      0      0        0        0      0       0       0  non-smoker       0         0         0          0  normal
+   18   71     144   10224   137  196  26852    40    185       74  198    27126       40   64  female      54     58          0       0         0        0      0      0        0        0      1       1       0  moderate         0         0         0          0  equivocal
+   19   84     123   10332   164  166  27224    20    192       86  168    27552       20   46  male        69     73          0       0         0        0      0      0        0        0      0       0       0  heavy            0         0         0          0  normal
+   20   62     159    9858   124  220  27280    40    185       67  222    27528       40   76  female      41     44          1       0         1        1      1      0        0        1      1       1       1  non-smoker       1         0         1          1  MI
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: stress_echo
+Observations:  20
+Variables:     33
+
+Variables (in creation order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  ---------
+  1  bhr         Num      8          bhr
+  2  basebp      Num      8          basebp
+  3  basedp      Num      8          basedp
+  4  pkhr        Num      8          pkhr
+  5  sbp         Num      8          sbp
+  6  dp          Num      8          dp
+  7  dose        Num      8          dose
+  8  maxhr       Num      8          maxhr
+  9  pctMphr     Num      8          pctMphr
+ 10  mbp         Num      8          mbp
+ 11  dpmaxdo     Num      8          dpmaxdo
+ 12  dobdose     Num      8          dobdose
+ 13  age         Num      8          age
+ 14  gender     Char      6          gender
+ 15  baseEF      Num      8          baseEF
+ 16  dobEF       Num      8          dobEF
+ 17  chestpain   Num      8          chestpain
+ 18  posecg      Num      8          posecg
+ 19  equivecg    Num      8          equivecg
+ 20  restwma     Num      8          restwma
+ 21  posse       Num      8          posse
+ 22  newmi       Num      8          newmi
+ 23  newptca     Num      8          newptca
+ 24  newcabg     Num      8          newcabg
+ 25  death       Num      8          death
+ 26  hxofht      Num      8          hxofht
+ 27  hxofdm      Num      8          hxofdm
+ 28  hxofcig    Char     10          hxofcig
+ 29  hxofmi      Num      8          hxofmi
+ 30  hxofptca    Num      8          hxofptca
+ 31  hxofcabg    Num      8          hxofcabg
+ 32  any_event   Num      8          any_event
+ 33  ecg        Char      9          ecg
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+female           10     50.00           10        50.00
+male             10     50.00           20       100.00
+
+                                        Cumulative    Cumulative
+hxofcig       Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+heavy                 5     25.00            5        25.00
+moderate              5     25.00           10        50.00
+non-smoker           10     50.00           20       100.00
+
+                                       Cumulative    Cumulative
+ecg          Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+MI                   5     25.00            5        25.00
+equivocal            4     20.00            9        45.00
+normal              11     55.00           20       100.00
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       60.000000    Sum Observations         1200.000000
+Std Deviation              10.930402    Variance                  119.473684
+Skewness                   -0.063141    Kurtosis                   -1.379487
+Uncorrected SS          74270.000000    Corrected SS             2270.000000
+Coeff Variation            18.217336    Std Error Mean              2.444112
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      60.000000  Std Deviation   10.930402
+Median    60.500000  Variance       119.473684
+Mode      43.000000  Range           33.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      43.000000
+1%          43.000000
+5%          44.000000
+10%         45.500000
+25% Q1      50.000000
+50% Median  60.500000
+75% Q3      70.000000
+90%         74.500000
+95%         75.500000
+99%         76.000000
+100% Max    76.000000
+
+          Extreme Observations          
+
+Lowest               Highest            
+--------  ---------  --------  ---------
+Value     43.000000  Value     71.000000
+Value     45.000000  Value     72.000000
+Value     46.000000  Value     74.000000
+Value     47.000000  Value     75.000000
+Value     48.000000  Value     76.000000
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.935652435  0.19822183
+Kolmogorov-Smirnov  0.113866169  0.931900644
+Anderson-Darling    0.393328843      0.15
+Cramer-von Mises    0.055458999  0.848105585
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         24.548791657         0
+Sign                       10  0.000001907
+Signed Rank               210  0.000088611
+
+
+                    Stem Leaf                     #  Boxplot
+                 43 |0                      1   
+                 44 |                       0   
+                 45 |0                      1   
+                 46 |0                      1   
+                 47 |0                      1   
+                 48 |0                      1   
+                 49 |                       0   
+                 50 |                       0   
+                 51 |                       0   
+                 52 |0                      1  |
+                 53 |                       0  |
+                 54 |0                      1  |
+                 55 |0                      1  |
+                 56 |                       0  |
+                 57 |0                      1  |
+                 58 |0                      1  |
+                 59 |                       0  |
+                 60 |                       0  +
+                 61 |                       0  |
+                 62 |                       0  |
+                 63 |0                      1  |
+                 64 |0                      1  |
+                 65 |0                      1  |
+                 66 |0                      1  |
+                 67 |                       0  |
+                 68 |                       0  |
+                 69 |0                      1  |
+                 70 |                       0  |
+                 71 |0                      1   
+                 72 |0                      1   
+                 73 |                       0   
+                 74 |0                      1   
+                 75 |0                      1   
+                 76 |0                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=age
+           |     +-----+
+           |     |     |
+        43-----*-----76   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+        76+                                       *+   *
+          |                                    *++
+          |                                * *++
+          |                               *++
+          |                            **++
+          |                          **++
+          |                         ++
+          |                       **
+          |                    ++*
+          |                  +* *
+          |                ++
+          |             +++* *
+          |           *+ *
+        43+      *  ++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss           Mean     Std Dev     Minimum   Lower Quartile      Median   Upper Quartile     Maximum    Skewness    Kurtosis
+ ---------------------------------------------------------------------------------------------------------------------------------------------------
+ basebp         20        0         139.55       14.04      120.00           125.75      139.50           153.75      160.00        0.10       -1.60
+ pkhr           20        0         144.20       14.41      124.00           130.50      142.50           158.75      165.00        0.08       -1.52
+ sbp            20        0         190.25       19.12      162.00           172.00      190.00           208.75      220.00        0.07       -1.35
+ age            20        0          60.00       10.93       43.00            49.00       60.50            70.50       76.00       -0.06       -1.38
+ baseEF         20        0          57.35       11.56       40.00            45.75       57.50            68.75       73.00       -0.13       -1.55
+ dobEF          20        0          61.75       11.58       44.00            50.50       62.50            72.75       78.00       -0.18       -1.50
+ ---------------------------------------------------------------------------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+Table of hxofcig by hxofmi
+
+hxofcig    |         0 |         1 |      Total
+-----------+-----------+-----------+-----------
+heavy      |         5 |         0 |          5
+           |     25.00 |      0.00 |      25.00
+           |    100.00 |      0.00 |     100.00
+           |     38.46 |      0.00 |      25.00
+-----------+-----------+-----------+-----------
+moderate   |         3 |         2 |          5
+           |     15.00 |     10.00 |      25.00
+           |     60.00 |     40.00 |     100.00
+           |     23.08 |     28.57 |      25.00
+-----------+-----------+-----------+-----------
+non-smoker |         5 |         5 |         10
+           |     25.00 |     25.00 |      50.00
+           |     50.00 |     50.00 |     100.00
+           |     38.46 |     71.43 |      50.00
+-----------+-----------+-----------+-----------
+Total      |        13 |         7 |         20
+
+               The TTEST Procedure                
+                Variable:  basebp                 
+
+gender             N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+female            10  152.2000    6.0700    1.9195
+male              10  126.9000    4.8408    1.5308
+Diff (1-2)             25.3000                    
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     10.30    <.0001
+Satterthwaite  Unequal        17.2     10.30    <.0001
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.57    0.5108
+
+
+Dependent Variable: baseEF
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+age_tert                 2       2196.4786       1098.2393      54.58     0.0000
+Error                   17        342.0714         20.1218          .          .
+Corrected Total         19       2538.5500                          .          .
+
+R-Square: 0.8652  Root MSE: 4.4857  Mean: 57.3500
+
+
+Student-Newman-Keuls Test for baseEF
+
+Alpha                            0.05
+Error Degrees of Freedom         17
+Error Mean Square                20.121849
+
+Level of          -----------Age Tertiles----------
+Age Tertiles          N         Mean      Std Dev
+
+0.0                   6      70.5000       1.8708
+1.0                   7      58.8571       6.0119
+2.0                   7      44.5714       4.2370
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err  Significant
+------------------------------------------------------------
+0.0 - 1.0                 11.6429       1.7647          ***
+0.0 - 2.0                 25.9286       1.7647          ***
+1.0 - 2.0                 14.2857       1.6954          ***
+
+
+                   The TTEST Procedure                    
+            Paired Difference:  baseEF - dobEF            
+
+       N      Mean   Std Dev   Std Err   t Value  Pr > |t|
+--------  --------  --------  --------  --------  --------
+      20   -4.4000    0.8208    0.1835    -23.97    <.0001
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+      19    -23.97    <.0001
+
+                    The CORR Procedure
+                            1 Variables:    basebp
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+basebp          20  139.55000  14.03558  2791.00000  120.00000  160.00000
+baseEF          20   57.35000  11.55889  1147.00000   40.00000   73.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+              basebp
+--------  --------
+baseEF    -0.97514
+              .
+   Spearman Correlation Coefficients, N = 20
+              basebp
+--------  --------
+baseEF    -0.94697
+   Kendall Tau b Correlation Coefficients, N = 20
+              basebp
+--------  --------
+baseEF    -0.80739

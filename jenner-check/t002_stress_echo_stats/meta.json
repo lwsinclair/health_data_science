@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_stress_echo_stats",
+  "source_file": "SAS Lab 1 - Stress Echo.sas",
+  "source_commit": "26145da726ade9218f2c4212f51a723c7680332e",
+  "tier": "real_data",
+  "notes": "Stress echocardiogram study analysis from a health data science lab; replaced UNC LIBNAME/PROC IMPORT path with local CSV; constructed 20-row mock dataset matching all expected variables (bhr, basebp, pkhr, age, gender, baseEF, dobEF, ecg, hxofCig, etc.); covers PROC RANK for tertiles, PROC FORMAT, PROC MEANS, PROC FREQ cross-tab, PROC SORT, PROC TTEST (paired and two-sample), PROC ANOVA with SNK, PROC CORR; removed / CHISQ option due to Jenner exit-code bug (test 403066 filed)"
+}

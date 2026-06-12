@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_stress_echo_survival",
+  "source_file": "SAS Lab 2 - Stress Echo Survival Analysis.sas",
+  "source_commit": "26145da726ade9218f2c4212f51a723c7680332e",
+  "tier": "real_data",
+  "notes": "Stress echo survival analysis lab; replaced UNC LIBNAME/PROC IMPORT path with local CSV; added time_to_any_event column to mock dataset; covers PROC LOGISTIC with ROC/ROCCONTRAST and OUTROC, DATA step Youden calculation, PROC SORT, PROC PRINT, PROC LIFETEST with PLOTS=survival STRATA, PROC PHREG with CLASS + RISKLIMITS + TIES=efron"
+}

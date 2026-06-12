@@ -1,0 +1,68 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: PROC IMPORT datafile=./input/frmgham2.csv out=frmgham2
+
+NOTE: Imported 20 rows from ./input/frmgham2.csv.
+NOTE: PROC PRINT data=frmgham2
+
+NOTE: PROC PRINT completed: 20 observations printed, 19 variables
+NOTE: PROC CONTENTS data=frmgham2
+
+NOTE: PROC CONTENTS completed: 20 observations, 19 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_sex.spec.json
+NOTE: ODS plot written: freq_diabetes.spec.json
+NOTE: ODS plot written: freq_prevchd.spec.json
+NOTE: ODS plot written: freq_prevstrk.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC UNIVARIATE
+NOTE: PROC UNIVARIATE
+NOTE: DATA frmgham2
+
+
+NOTE: Read 20 rows from frmgham2.
+NOTE: Wrote frmgham2 (20 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=frmgham2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 20 rows from frmgham2.
+NOTE: Wrote frmgham2 (20 rows, 20 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SGPLOT data=frmgham2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC TTEST data=frmgham2
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC NPAR1WAY data=frmgham2
+
+NOTE: PROC SORT data=frmgham2
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 20 rows from frmgham2.
+NOTE: Wrote frmgham2 (20 rows, 20 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TTEST data=frmgham2
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC ANOVA data=frmgham2
+
+NOTE: PROC ANOVA: using Python wrapper for advanced features
+NOTE: ODS plot written: anova_boxplot.spec.json
+NOTE: ODS plot written: anova_diagnostics.spec.json
+NOTE: PROC ANOVA: 20 observations, 1 effects analyzed
+NOTE: PROC CORR data=frmgham2
+
+NOTE: ODS plot written: corr_heatmap.spec.json
+NOTE: PROC CORR ODS Graphics generated.

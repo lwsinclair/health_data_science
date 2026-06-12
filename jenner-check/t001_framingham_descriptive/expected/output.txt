@@ -1,0 +1,608 @@
+
+  Obs  SEX  TOTCHOL  GLUCOSE  SYSBP  DIABETES  PREVCHD  PREVSTRK  TIMEAP  TIMECHD  PREVMI  PREVAP  ANYCHD  AGE  BPMEDS  STROKE  CURSMOKE   BMI  HEARTRTE  TIME
+-----  ---  -------  -------  -----  --------  -------  --------  ------  -------  ------  ------  ------  ---  ------  ------  --------  ----  --------  ----
+    1    1      220       85    130         0        0         0    8766     8766       0       0       0   45       0       0         1  26.5        75  8766
+    2    2      245       90    142         0        0         0    8760     8760       0       0       0   52       0       0         0  28.3        80  8760
+    3    1      195      110    118         1        0         0    3285     3285       0       0       0   61       1       0         0  24.1        88  3285
+    4    2      280       72    155         0        1         0    8766     2190       1       0       1   68       1       0         0  31.2        72  2190
+    5    1      210       95    125         0        0         0    8766     8766       0       0       0   49       0       0         1  27.8        70  8766
+    6    2      235       88    138         0        0         0    8760     8760       0       0       0   55       0       0         0  29.1        76  8760
+    7    1      255      125    148         1        1         0    1460     1460       1       0       1   63       1       0         0    32        90  1460
+    8    2      190       78    122         0        0         0    8766     8766       0       0       0   42       0       0         1  22.9        68  8766
+    9    1      260      150    162         1        0         1    2920     2920       0       0       1   70       1       1         0  29.8        85  2920
+   10    2      215       82    135         0        0         0    8760     8760       0       0       0   47       0       0         1  25.4        74  8760
+   11    1      230       92    140         0        0         0    8766     8766       0       0       0   53       0       0         0  27.1        78  8766
+   12    2      265      135    158         1        0         0    4380     4380       0       0       0   66       1       0         0  30.5        82  4380
+   13    1      200       80    128         0        0         0    8766     8766       0       0       0   44       0       0         1  25.8        72  8766
+   14    2      250       98    145         0        1         0    8760     3650       1       1       1   60       1       0         0  28.7        79  3650
+   15    1      185       75    120         0        0         0    8766     8766       0       0       0   38       0       0         1  23.2        65  8766
+   16    2      240      105    150         0        0         0    8760     8760       0       0       0   57       0       0         0  27.9        77  8760
+   17    1      270      160    170         1        1         1    1825     1825       1       1       1   72       1       1         0  33.1        92  1825
+   18    2      205       85    132         0        0         0    8766     8766       0       0       0   46       0       0         1    26        71  8766
+   19    1      225       88    136         0        0         0    8766     8766       0       0       0   50       0       0         0  28.5        76  8766
+   20    2      258      118    153         1        0         0    5475     5475       0       0       0   64       1       0         0  31.8        84  5475
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: frmgham2
+Observations:  20
+Variables:     19
+
+Variables (in creation order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  --------
+  1  SEX        Num      8          SEX
+  2  TOTCHOL    Num      8          TOTCHOL
+  3  GLUCOSE    Num      8          GLUCOSE
+  4  SYSBP      Num      8          SYSBP
+  5  DIABETES   Num      8          DIABETES
+  6  PREVCHD    Num      8          PREVCHD
+  7  PREVSTRK   Num      8          PREVSTRK
+  8  TIMEAP     Num      8          TIMEAP
+  9  TIMECHD    Num      8          TIMECHD
+ 10  PREVMI     Num      8          PREVMI
+ 11  PREVAP     Num      8          PREVAP
+ 12  ANYCHD     Num      8          ANYCHD
+ 13  AGE        Num      8          AGE
+ 14  BPMEDS     Num      8          BPMEDS
+ 15  STROKE     Num      8          STROKE
+ 16  CURSMOKE   Num      8          CURSMOKE
+ 17  BMI        Num      8          BMI
+ 18  HEARTRTE   Num      8          HEARTRTE
+ 19  TIME       Num      8          TIME
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+SEX    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1             10     50.00           10        50.00
+2             10     50.00           20       100.00
+
+                                      Cumulative    Cumulative
+DIABETES    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                  14     70.00           14        70.00
+1                   6     30.00           20       100.00
+
+                                     Cumulative    Cumulative
+PREVCHD    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+0                 16     80.00           16        80.00
+1                  4     20.00           20       100.00
+
+                                      Cumulative    Cumulative
+PREVSTRK    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                  18     90.00           18        90.00
+1                   2     10.00           20       100.00
+                                                The UNIVARIATE Procedure
+                                                   Variable:  TOTCHOL
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                      231.650000    Sum Observations         4633.000000
+Std Deviation              28.520122    Variance                  813.397368
+Skewness                   -0.052340    Kurtosis                   -1.157344
+Uncorrected SS        1088689.000000    Corrected SS            15454.550000
+Coeff Variation            12.311730    Std Error Mean              6.377293
+
+          Basic Statistical Measures           
+
+Location              Variability              
+--------  ----------  -------------  ----------
+Mean      231.650000  Std Deviation   28.520122
+Median    232.500000  Variance       813.397368
+Mode      185.000000  Range           95.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      185.000000
+1%          185.000000
+5%          187.500000
+10%         192.500000
+25% Q1      207.500000
+50% Median  232.500000
+75% Q3      256.500000
+90%         267.500000
+95%         275.000000
+99%         280.000000
+100% Max    280.000000
+
+           Extreme Observations           
+
+Lowest                Highest             
+--------  ----------  --------  ----------
+Value     185.000000  Value     258.000000
+Value     190.000000  Value     260.000000
+Value     195.000000  Value     265.000000
+Value     200.000000  Value     270.000000
+Value     205.000000  Value     280.000000
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.964531887  0.637756851
+Kolmogorov-Smirnov  0.093526964  0.98780062
+Anderson-Darling    0.22790467      0.15
+Cramer-von Mises    0.032932367  0.968828564
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         36.324188512         0
+Sign                       10  0.000001907
+Signed Rank               210  0.000088611
+
+
+                    Stem Leaf                     #  Boxplot
+                185 |0                      1   
+                186 |                       0   
+                187 |                       0   
+                188 |                       0   
+                189 |                       0   
+                190 |0                      1   
+                191 |                       0   
+                192 |                       0   
+                193 |                       0   
+                194 |                       0   
+                195 |0                      1   
+                196 |                       0   
+                197 |                       0   
+                198 |                       0   
+                199 |                       0   
+                200 |0                      1   
+                201 |                       0   
+                202 |                       0   
+                203 |                       0   
+                204 |                       0   
+                205 |0                      1   
+                206 |                       0   
+                207 |                       0   
+                208 |                       0   
+                209 |                       0   
+                210 |0                      1  |
+                211 |                       0  |
+                212 |                       0  |
+                213 |                       0  |
+                214 |                       0  |
+                215 |0                      1  |
+                216 |                       0  |
+                217 |                       0  |
+                218 |                       0  |
+                219 |                       0  |
+                220 |0                      1  |
+                221 |                       0  |
+                222 |                       0  |
+                223 |                       0  |
+                224 |                       0  |
+                225 |0                      1  |
+                226 |                       0  |
+                227 |                       0  |
+                228 |                       0  |
+                229 |                       0  |
+                230 |0                      1  |
+                231 |                       0  |
+                232 |                       0  +
+                233 |                       0  |
+                234 |                       0  |
+                235 |0                      1  |
+                236 |                       0  |
+                237 |                       0  |
+                238 |                       0  |
+                239 |                       0  |
+                240 |0                      1  |
+                241 |                       0  |
+                242 |                       0  |
+                243 |                       0  |
+                244 |                       0  |
+                245 |0                      1  |
+                246 |                       0  |
+                247 |                       0  |
+                248 |                       0  |
+                249 |                       0  |
+                250 |0                      1  |
+                251 |                       0  |
+                252 |                       0  |
+                253 |                       0  |
+                254 |                       0  |
+                255 |0                      1  |
+                256 |                       0  |
+                257 |                       0  |
+                258 |0                      1   
+                259 |                       0   
+                260 |0                      1   
+                261 |                       0   
+                262 |                       0   
+                263 |                       0   
+                264 |                       0   
+                265 |0                      1   
+                266 |                       0   
+                267 |                       0   
+                268 |                       0   
+                269 |                       0   
+                270 |0                      1   
+                271 |                       0   
+                272 |                       0   
+                273 |                       0   
+                274 |                       0   
+                275 |                       0   
+                276 |                       0   
+                277 |                       0   
+                278 |                       0   
+                279 |                       0   
+                280 |0                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=TOTCHOL
+           |     +-----+
+           |     |     |
+        185-----*-----280   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+       280+                                         +++*
+          |                                       *+
+          |                                    *++
+          |                               **+*+
+          |                             * ++
+          |                           **++
+          |                          *+
+          |                       +*+
+          |                     +**
+          |                  +++*
+          |                ++**
+          |             +++*
+          |          +*+ *
+       185+      * ++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  GLUCOSE
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                      100.550000    Sum Observations         2011.000000
+Std Deviation              25.069325    Variance                  628.471053
+Skewness                    1.161188    Kurtosis                    0.515382
+Uncorrected SS         214147.000000    Corrected SS            11940.950000
+Coeff Variation            24.932198    Std Error Mean              5.605671
+
+          Basic Statistical Measures           
+
+Location              Variability              
+--------  ----------  -------------  ----------
+Mean      100.550000  Std Deviation   25.069325
+Median     91.000000  Variance       628.471053
+Mode       85.000000  Range           88.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       72.000000
+1%           72.000000
+5%           73.500000
+10%          76.500000
+25% Q1       83.500000
+50% Median   91.000000
+75% Q3      114.000000
+90%         142.500000
+95%         155.000000
+99%         160.000000
+100% Max    160.000000
+
+          Extreme Observations           
+
+Lowest               Highest             
+--------  ---------  --------  ----------
+Value     72.000000  Value     118.000000
+Value     75.000000  Value     125.000000
+Value     78.000000  Value     135.000000
+Value     80.000000  Value     150.000000
+Value     82.000000  Value     160.000000
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.874890927  0.014336497
+Kolmogorov-Smirnov  0.190509718  0.410844189
+Anderson-Darling    0.952366246      0.01
+Cramer-von Mises    0.16674913  0.344351912
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         17.937191028         0
+Sign                       10  0.000001907
+Signed Rank               210  0.000088611
+
+
+                    Stem Leaf                     #  Boxplot
+                 72 |0                      1   
+                 73 |                       0   
+                 74 |                       0   
+                 75 |0                      1   
+                 76 |                       0   
+                 77 |                       0   
+                 78 |0                      1   
+                 79 |                       0   
+                 80 |0                      1   
+                 81 |                       0   
+                 82 |0                      1   
+                 83 |                       0   
+                 84 |                       0   
+                 85 |00                     2  |
+                 86 |                       0  |
+                 87 |                       0  |
+                 88 |00                     2  |
+                 89 |                       0  |
+                 90 |0                      1  +
+                 91 |                       0  +
+                 92 |0                      1  |
+                 93 |                       0  |
+                 94 |                       0  |
+                 95 |0                      1  |
+                 96 |                       0  |
+                 97 |                       0  |
+                 98 |0                      1  |
+                 99 |                       0  |
+                100 |                       0  |
+                101 |                       0  |
+                102 |                       0  |
+                103 |                       0  |
+                104 |                       0  |
+                105 |0                      1  |
+                106 |                       0  |
+                107 |                       0  |
+                108 |                       0  |
+                109 |                       0  |
+                110 |0                      1  |
+                111 |                       0  |
+                112 |                       0  |
+                113 |                       0  |
+                114 |                       0  |
+                115 |                       0  |
+                116 |                       0  |
+                117 |                       0  |
+                118 |0                      1   
+                119 |                       0   
+                120 |                       0   
+                121 |                       0   
+                122 |                       0   
+                123 |                       0   
+                124 |                       0   
+                125 |0                      1   
+                126 |                       0   
+                127 |                       0   
+                128 |                       0   
+                129 |                       0   
+                130 |                       0   
+                131 |                       0   
+                132 |                       0   
+                133 |                       0   
+                134 |                       0   
+                135 |0                      1   
+                136 |                       0   
+                137 |                       0   
+                138 |                       0   
+                139 |                       0   
+                140 |                       0   
+                141 |                       0   
+                142 |                       0   
+                143 |                       0   
+                144 |                       0   
+                145 |                       0   
+                146 |                       0   
+                147 |                       0   
+                148 |                       0   
+                149 |                       0   
+                150 |0                      1   
+                151 |                       0   
+                152 |                       0   
+                153 |                       0   
+                154 |                       0   
+                155 |                       0   
+                156 |                       0   
+                157 |                       0   
+                158 |                       0   
+                159 |                       0   
+                160 |0                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=GLUCOSE
+           |     +-----+
+           |     |     |
+        72-----*-----160   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+       160+                                            *   +++
+          |                                       *     +++
+          |                                          +++
+          |                                        ++
+          |                                    *+++
+          |                                  *++
+          |                                *+
+          |                             ++*
+          |                          +++*
+          |                        ++  *
+          |                     +++* **
+          |                  +*+***
+          |              *+*+*
+        72+      *    * ++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+                                                  The MEANS Procedure
+
+ Variable        N   N Miss           Mean     Std Dev     Minimum   Lower Quartile      Median   Upper Quartile     Maximum    Skewness    Kurtosis
+ ---------------------------------------------------------------------------------------------------------------------------------------------------
+ TOTCHOL        20        0         231.65       28.52      185.00           206.25      232.50           257.25      280.00       -0.05       -1.16
+ GLUCOSE        20        0         100.55       25.07       72.00            82.75       91.00           116.00      160.00        1.16        0.52
+ SYSBP          20        0         140.35       14.65      118.00           128.50      139.00           152.25      170.00        0.28       -0.71
+ ---------------------------------------------------------------------------------------------------------------------------------------------------
+
+               The TTEST Procedure                
+                Variable:  TOTCHOL                
+
+SEX                N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+1                 10  225.0000   28.9636    9.1591
+2                 10  238.3000   27.9287    8.8318
+Diff (1-2)            -13.3000                    
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     -1.05    0.3097
+Satterthwaite  Unequal        18.0     -1.05    0.3097
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.08    0.9155
+
+                              The NPAR1WAY Procedure                              
+                 Wilcoxon Scores (Rank Sums) for Variable TOTCHOL                 
+
+SEX              N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+1               10        92.0000           105.0000           13.2300      9.2000
+2               10       118.0000           105.0000           13.2300     11.8000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         0.9657
+DF                      1
+Pr > Chi-Square    0.3258
+P Value            0.3258
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                  92.0000
+Expected Under H0                 105.0000
+Std Dev Under H0                   13.2288
+Z                                  -0.9827
+Two-Sided Pr > |Z|                  0.3258
+P Value                             0.3258
+Exact Two-Sided Pr >= |S - Mean|    0.3530
+
+               The TTEST Procedure                
+                Variable:  GLUCOSE                
+
+DIABETES           N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+0                 14   86.6429    9.0944    2.4306
+1                  6  133.0000   19.1833    7.8316
+Diff (1-2)            -46.3571                    
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18     -7.47    <.0001
+Satterthwaite  Unequal         6.0     -5.65    0.0013
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      4.45    0.0279
+
+
+Dependent Variable: GLUCOSE
+
+Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+--------------------------------------------------------------------------------
+DIABETES                 1       9025.7357       9025.7357      55.73     0.0000
+Error                   18       2915.2143        161.9563          .          .
+Corrected Total         19      11940.9500                          .          .
+
+R-Square: 0.7559  Root MSE: 12.7262  Mean: 100.5500
+
+
+Student-Newman-Keuls Test for GLUCOSE
+
+Alpha                            0.05
+Error Degrees of Freedom         18
+Error Mean Square                161.956349
+
+Level of          -----------DIABETES----------
+DIABETES              N         Mean      Std Dev
+
+0.0                  14      86.6429       9.0944
+1.0                   6     133.0000      19.1833
+
+Comparisons significant at the 0.05 level are indicated by ***.
+
+Comparison             Difference      Std Err  Significant
+------------------------------------------------------------
+1.0 - 0.0                 46.3571       4.3910          ***
+
+
+                    The CORR Procedure
+                      2 Variables:    DIABETES   GLUCOSE
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+DIABETES        20    0.30000   0.47016     6.00000   0.00000    1.00000
+GLUCOSE         20  100.55000  25.06932  2011.00000  72.00000  160.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+            DIABETES   GLUCOSE
+--------  --------  --------
+DIABETES   1.00000   0.86940
+              .       <.0001
+GLUCOSE    0.86940   1.00000
+            <.0001      .
